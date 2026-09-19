@@ -1,21 +1,21 @@
 Agent icon sources and licenses
 
-These icons identify the featured products. Business Onboarding is independent
-and is not affiliated with or endorsed by OpenAI, Nous Research or OpenClaw.
-Codex is an OpenAI product. No integration certification is implied.
+Names and marks identify their products. Business Onboarding is independent and
+is not affiliated with OpenAI, Anthropic, Nous Research or OpenClaw.
+No integration certification or endorsement is implied.
 
-Codex icon: LobeHub Icons (MIT catalog asset), used unchanged.
+Codex: unchanged LobeHub Icons asset, MIT. Local license: LICENSE-lobehub-icons.txt
 https://raw.githubusercontent.com/lobehub/lobe-icons/a94750e3f5f8fc33757b839d85030e742284e43a/packages/static-svg/icons/codex.svg
-Local license: LICENSE-lobehub-icons.txt
 Product mark guidance: https://openai.com/brand/
 
-Hermes Agent icon: official NousResearch/hermes-agent website favicon, unchanged.
+Claude Code: unchanged Claude mark from LobeHub Icons, MIT. Local license: LICENSE-lobehub-icons.txt
+https://raw.githubusercontent.com/lobehub/lobe-icons/a94750e3f5f8fc33757b839d85030e742284e43a/packages/static-svg/icons/claude.svg
+
+Hermes Agent: unchanged official favicon, MIT. Local license: LICENSE-hermes.txt
 https://raw.githubusercontent.com/NousResearch/hermes-agent/a51143fbbe6ddbc0c7f403d0579c4d75504c6793/website/static/img/favicon.svg
-Local license: LICENSE-hermes.txt (MIT)
 
-OpenClaw icon: official openclaw/openclaw Linux app icon, unchanged.
-https://raw.githubusercontent.com/openclaw/openclaw/2cbef434846ad61129eb7076c994a6077e72b08f/apps/linux/src-tauri/icons/icon.svg
-Local license: LICENSE-openclaw.txt (MIT)
+OpenClaw: unchanged official monochrome tray mark, MIT. Local license: LICENSE-openclaw.txt
+https://raw.githubusercontent.com/openclaw/openclaw/9ce4ad6cd721c9af9bffe5d0cafa43a4faed4824/apps/linux/src-tauri/icons/tray-template.svg
 
-The MIT license notices are distributed beside this file. Catalog/code licenses
-do not grant trademark ownership. Names and marks remain with their owners.
+MIT notices are distributed beside this file. These licenses do not grant
+trademark ownership. Names and marks remain with their owners.

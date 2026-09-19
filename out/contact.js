@@ -3,7 +3,7 @@ const CONTACT_EMAIL = 'business@sojulee.com';
 function prepareInquiry(business, email, task) {
   return {
     subject: 'Business Onboarding: ' + business.replace(/[\r\n]+/g, ' '),
-    body: 'Business: ' + business + '\nReply email: ' + (email || 'Use my sending address') + '\n\nHelp requested:\n' + task + '\n\nPlease let me know about starter access or next steps for guided setup.'
+    body: 'Business: ' + business + '\nReply email: ' + (email || 'Use my sending address') + '\n\nHelp requested:\n' + task + '\n\nPlease let me know the next steps for guided setup.'
   };
 }
 function inquiryMailto(inquiry) {
