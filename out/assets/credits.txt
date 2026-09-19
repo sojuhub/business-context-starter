@@ -1,0 +1,21 @@
+Agent icon sources and licenses
+
+These icons identify the featured products. Business Onboarding is independent
+and is not affiliated with or endorsed by OpenAI, Nous Research or OpenClaw.
+Codex is an OpenAI product. No integration certification is implied.
+
+Codex icon: LobeHub Icons (MIT catalog asset), used unchanged.
+https://raw.githubusercontent.com/lobehub/lobe-icons/a94750e3f5f8fc33757b839d85030e742284e43a/packages/static-svg/icons/codex.svg
+Local license: LICENSE-lobehub-icons.txt
+Product mark guidance: https://openai.com/brand/
+
+Hermes Agent icon: official NousResearch/hermes-agent website favicon, unchanged.
+https://raw.githubusercontent.com/NousResearch/hermes-agent/a51143fbbe6ddbc0c7f403d0579c4d75504c6793/website/static/img/favicon.svg
+Local license: LICENSE-hermes.txt (MIT)
+
+OpenClaw icon: official openclaw/openclaw Linux app icon, unchanged.
+https://raw.githubusercontent.com/openclaw/openclaw/2cbef434846ad61129eb7076c994a6077e72b08f/apps/linux/src-tauri/icons/icon.svg
+Local license: LICENSE-openclaw.txt (MIT)
+
+The MIT license notices are distributed beside this file. Catalog/code licenses
+do not grant trademark ownership. Names and marks remain with their owners.

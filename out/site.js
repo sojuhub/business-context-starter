@@ -1,38 +1,11 @@
 'use strict';
 
-const previewCopy = {
-  with: {
-    heading: 'Using your approved business brief',
-    response: 'Thanks for thinking of Alder Cup! Could you confirm the exact date for your group of 10 at 3 pm?\n\nGroups of 8 or more need staff approval, so your booking isn’t confirmed. We can check with the team, but can’t promise a discount.',
-    note: 'Knows the group rule. Leaves availability for staff to confirm.'
-  },
-  without: {
-    heading: 'No business details attached',
-    response: 'Thanks for reaching out! We’d love to help. Please contact our team to discuss group bookings and any available offers.',
-    note: 'Friendly wording. You still need to add the policy and next step.'
-  }
-};
-
-document.querySelectorAll('[data-preview-mode]').forEach(button => {
-  button.addEventListener('click', () => {
-    const mode = button.dataset.previewMode;
-    const copy = previewCopy[mode];
-    if (!copy) return;
-    document.querySelectorAll('[data-preview-mode]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-    document.querySelector('#workspace-demo').dataset.mode = mode;
-    document.querySelector('#preview-heading').textContent = copy.heading;
-    document.querySelector('#preview-response').textContent = copy.response;
-    document.querySelector('#preview-note').textContent = copy.note;
-    document.querySelector('#context-state').textContent = mode === 'with' ? '3 sources attached' : 'No sources attached';
-  });
-});
-
 async function copyVisibleText(target, status) {
   const element = document.querySelector(target);
   const text = 'value' in element ? element.value : element.textContent;
   try {
     await navigator.clipboard.writeText(text);
-    status.textContent = 'Copied. Paste it into your Codex project.';
+    status.textContent = 'Copied. Paste it into your agent’s workspace.';
   } catch (_) {
     const range = document.createRange();
     range.selectNodeContents(element);
@@ -53,3 +26,21 @@ document.querySelectorAll('[data-file-tab]').forEach(button => {
     document.querySelectorAll('[data-file-panel]').forEach(panel => panel.hidden = panel.id !== button.dataset.fileTab);
   });
 });
+
+const AGENT_GUIDES = Object.freeze({
+  codex: {label:'Codex', note:'Open the starter folder in Codex and paste the prompt into that project. This is the starter’s first validation target.'},
+  hermes: {label:'Hermes', note:'Make the starter folder readable in your Hermes workspace, then paste the prompt. Verify file access and each messaging channel in that environment; this starter path is not yet end-to-end tested.'},
+  openclaw: {label:'OpenClaw', note:'Make the starter files available to your OpenClaw workspace, then paste the prompt. Verify the workspace, connected channels and send permissions; this starter path is not yet end-to-end tested.'}
+});
+function selectAgent(name) {
+  const selected = Object.hasOwn(AGENT_GUIDES, name) ? name : 'codex';
+  const guide = AGENT_GUIDES[selected];
+  document.querySelectorAll('[data-agent]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.agent === selected)));
+  document.querySelector('#agent-guide-note').textContent = guide.note;
+  document.querySelector('#selected-agent-label').textContent = guide.label;
+}
+if (document.querySelector('#agent-guide-note')) {
+  const agent = new URLSearchParams(window.location.search).get('agent');
+  selectAgent(agent);
+  document.querySelectorAll('[data-agent]').forEach(button => button.addEventListener('click', () => selectAgent(button.dataset.agent)));
+}
