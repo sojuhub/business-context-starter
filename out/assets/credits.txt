@@ -11,7 +11,7 @@ Product mark guidance: https://openai.com/brand/
 Claude Code: unchanged Claude mark from LobeHub Icons, MIT. Local license: LICENSE-lobehub-icons.txt
 https://raw.githubusercontent.com/lobehub/lobe-icons/a94750e3f5f8fc33757b839d85030e742284e43a/packages/static-svg/icons/claude.svg
 
-Hermes Agent: unchanged official favicon, MIT. Local license: LICENSE-hermes.txt
+Hermes Agent: official favicon, centered and optically resized for this site, MIT. Local license: LICENSE-hermes.txt
 https://raw.githubusercontent.com/NousResearch/hermes-agent/a51143fbbe6ddbc0c7f403d0579c4d75504c6793/website/static/img/favicon.svg
 
 OpenClaw: unchanged official monochrome tray mark, MIT. Local license: LICENSE-openclaw.txt
@@ -19,3 +19,5 @@ https://raw.githubusercontent.com/openclaw/openclaw/9ce4ad6cd721c9af9bffe5d0cafa
 
 MIT notices are distributed beside this file. These licenses do not grant
 trademark ownership. Names and marks remain with their owners.
+
+Business Onboarding mark: original project artwork generated for this site.
